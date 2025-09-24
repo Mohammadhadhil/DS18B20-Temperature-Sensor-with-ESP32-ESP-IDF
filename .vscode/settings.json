@@ -1,0 +1,18 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\UTECH\\Utech_FW\\toolchain\\esp\\v5.4.1\\esp-idf",
+  "idf.toolsPathWin": "d:\\UTECH\\Utech_FW\\toolchain\\.espressif",
+  "idf.pythonInstallPath": "d:\\UTECH\\Utech_FW\\toolchain\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "files.associations": {
+    "esp_err.h": "c",
+    "esp_idf_lib_helpers.h": "c",
+    "esp_idf_version.h": "c",
+    "ets_sys.h": "c",
+    "esp_log.h": "c",
+    "freertos.h": "c",
+    "stdio.h": "c",
+    "ds18x20.h": "c"
+  },
+  "idf.portWin": "COM5",
+  "idf.flashType": "UART"
+}

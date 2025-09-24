@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

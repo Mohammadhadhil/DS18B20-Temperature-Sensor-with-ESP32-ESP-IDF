@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/CMakeFiles/bootloader
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/CMakeFiles/bootloader.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/CMakeFiles/bootloader-complete.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/UTECH/JOB/PROJECTS/DPL UNIVERSAL GLOVES BIYAGAM/DS18B20 Temperature Sensor with ESP32 ESP-IDF/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
